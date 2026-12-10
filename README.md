@@ -27,7 +27,9 @@ We detect potholes in road images. A detector is trained on close-up pothole pho
 | `splits/frozen_test_set.sha256` | SHA-256 of the frozen test list |
 | `splits/*_files.txt` | Image lists for every split |
 | `splits/duplicate_report.json` | Near-duplicate check results |
-| `results/` | Dataset statistics, example images, baseline results |
+| `milestone_results.csv`, `milestone_results.json` | Baseline results on the validation sets |
+| `dataset_stats.csv`, `example_images.png` | Dataset statistics and the example-images figure |
+| `Milestone_Report.pdf` | The milestone report |
 
 **Frozen test-set hash:** `bddfcf5c7203e9a1990129ba55bec24797abbcc75abc82c971be6fe468371c44`
 
