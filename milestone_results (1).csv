@@ -1,0 +1,7 @@
+Model,Split,mAP@0.5,mAP@0.5:0.95,precision,recall,F1,FP per pothole-free image
+Classical (trivial),Chitholian val,0.01,0.003,0.045,0.094,0.06,
+Classical (trivial),Japan val,0.002,0.001,0.017,0.02,0.018,1.8
+Grounding DINO (zero-shot),Chitholian val,0.346,0.215,0.403,0.458,0.429,
+Grounding DINO (zero-shot),Japan val,0.033,0.011,0.101,0.137,0.117,2.1
+YOLOv8n fine-tuned (seed 0),Chitholian val,0.751,0.485,0.558,0.787,0.653,
+YOLOv8n fine-tuned (seed 0),Japan val,0.132,0.03,0.188,0.314,0.235,1.1
