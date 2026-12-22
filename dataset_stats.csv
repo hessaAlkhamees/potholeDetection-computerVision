@@ -1,0 +1,6 @@
+,images,pothole_boxes,pothole_free_images,small,medium,large
+chit_train,532,1463,0,360,558,545
+chit_val,133,277,0,35,106,136
+japan_val,40,51,10,11,33,7
+japan_test,1391,2157,50,615,1304,238
+pool,500,1031,0,94,622,315
