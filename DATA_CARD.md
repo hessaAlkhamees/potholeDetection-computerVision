@@ -62,4 +62,4 @@ Images are not in the repository (license and size).
 
 1. **Chitholian:** Roboflow Universe → `itech-area/pothole-ndjrq` → version 1 → Download → YOLOv8 → zip. Save as `MyDrive/pothole_project/chitholian.zip`.
 2. **RDD2022:** download the Figshare zip and copy `RDD2022/Japan.zip` and `RDD2022/India.zip` to `MyDrive/pothole_project/`.
-3. The exact split lists are in `splits/*_files.txt`. Run `pothole_milestone.ipynb` except steps 5 and 6, which were run once at the milestone.
+3. The exact split lists are in `splits/*_files.txt`. Run `pothole_final.ipynb` except steps 5 and 6, which were run once at the milestone.
