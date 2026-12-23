@@ -106,8 +106,10 @@ The final model (`full_seed0`, YOLOv8n) is in `weights/best.pt`. Download link: 
 
 ## Team and contributions
 
-- **Hessa Alkhamees:** data download, splits and frozen test set, baselines and the evaluation function, README and data card; in the final phase the data-size ablation, the final test evaluation with bootstrap confidence intervals and AP by size, and report Sections I to V.
-- **Shorouq Baqer:** label check, repository setup and review, YOLOv8n training, data card review; in the final phase pseudo-labeling and its ablation, the failure analysis and the attempted fix, the Gradio demo, the model card, and report Sections VI to VIII.
+- **Hessa Alkhamees:** data download, splits and frozen test set, baselines, evaluation function, README and data card, milestone report  ,pseudo-labeling, data, final test evaluation, report failure analysis ,method ,conclusion.
+Shorouq Baqer: label check, repository setup and review, YOLOv8n training, data card review final ablation, failure analysis, Gradio demo, report abstract ,introduction, ethics ,bias and experiment.
+
+- **Shorouq Baqer:** label check, repository setup and review, YOLOv8n training, data card review final ablation, failure analysis, Gradio demo, report abstract ,introduction, ethics ,bias and experiment.
 
 ---
 
